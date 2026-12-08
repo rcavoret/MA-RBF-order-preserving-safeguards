@@ -189,6 +189,6 @@ An existing comment/metadata field in `script_verify_80digits.m` refers to `NUME
 
 ## Citation and reuse
 
-When using these experiments or methods, cite the accompanying manuscript by **Roberto Cavoretto and Alessandra De Rossi**, *Order-preserving safeguards and sharp convergence bounds for Matérn RBF time stepping*. The title and author information above follow the supplied manuscript; no publication status, DOI, or release identifier is assumed.
+When using these experiments or methods, cite the accompanying manuscript by **Roberto Cavoretto**, *Order-preserving safeguards and sharp convergence bounds for Matérn RBF time stepping*. The title and author information above follow the supplied manuscript; no publication status, DOI, or release identifier is assumed.
 
 The manuscript identifies the existing MA-RBF repository as the source of the original formula implementations. The supplied code archive contains no license file, and this README does not assign a software license or additional reuse permissions.
