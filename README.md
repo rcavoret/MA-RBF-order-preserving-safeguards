@@ -1,7 +1,7 @@
 MATLAB implementations and reproducibility scripts accompanying the manuscript:
 
 > **Order-preserving safeguards and sharp convergence bounds for Matérn RBF time stepping**  
-> Roberto Cavoretto and Alessandra De Rossi
+> Roberto Cavoretto
 
 The package investigates Taylor-expanded Matérn radial basis function (MA-RBF) corrections to fixed-step methods for ordinary differential equation initial-value problems. It includes classical and multiquadric RBF (MQ-RBF) comparisons, the original MA-RBF recurrences, and order-preserving safeguarded Adams methods for scalar problems and systems.
 
